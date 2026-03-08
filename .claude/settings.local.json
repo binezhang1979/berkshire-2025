@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx next:*)",
+      "Bash(powershell.exe:*)",
+      "Bash(npm install:*)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(mkdir:*)",
+      "Bash(curl:*)",
+      "WebFetch(domain:13f.info)",
+      "WebFetch(domain:hedgefollow.com)",
+      "WebFetch(domain:www.dataroma.com)",
+      "WebFetch(domain:stockcircle.com)",
+      "WebFetch(domain:seekingalpha.com)",
+      "WebFetch(domain:www.cnbc.com)",
+      "WebFetch(domain:www.trustfinance.com)",
+      "WebFetch(domain:www.morningstar.com)",
+      "WebFetch(domain:www.capitalaidaily.com)",
+      "WebFetch(domain:buyshares.co.uk)",
+      "WebFetch(domain:www.13radar.com)",
+      "WebFetch(domain:www.sec.gov)",
+      "WebFetch(domain:efts.sec.gov)",
+      "WebFetch(domain:valuesider.com)",
+      "WebFetch(domain:www.home.saxo)",
+      "WebFetch(domain:global.morningstar.com)",
+      "WebFetch(domain:www.kiplinger.com)",
+      "WebFetch(domain:www.suredividend.com)",
+      "Bash(cp:*)",
+      "Bash(grep:*)",
+      "Bash(where:*)"
+    ]
+  }
+}

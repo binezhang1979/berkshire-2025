@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read D:\\Claude\\berkshire-2025\\**",
+      "Edit D:\\Claude\\berkshire-2025\\**",
+      "Write D:\\Claude\\berkshire-2025\\**",
+      "Glob *",
+      "Grep *",
+      "Bash(npm *)",
+      "Bash(npx next *)",
+      "Bash(powershell *)",
+      "Read D:\\OneDrive\\个股-数据-财报\\**",
+      "Bash(node *)",
+      "Bash(ls *)"
+    ]
+  }
+}
